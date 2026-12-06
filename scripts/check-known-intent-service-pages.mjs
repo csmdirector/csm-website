@@ -7,6 +7,7 @@ const pages = [
   ['guitar-lessons.html', 'guitar', '/book-intro/?service=guitar'],
   ['drum-lessons.html', 'drums', '/book-intro/?service=drums'],
   ['violin-lessons.html', 'violin', '/book-intro/?service=violin'],
+  ['cello-lessons.html', 'cello', '/book-intro/?service=cello'],
   ['early-childhood-music-discovery-lessons.html', 'music-discovery', '/book-intro/?service=music-discovery']
 ];
 
@@ -35,11 +36,19 @@ assert.match(violinLanding, /<title>Violin Lessons in Cincinnati/);
 assert.match(violinLanding, /<h1>Violin Lessons <em>in Cincinnati<\/em><\/h1>/);
 assert.match(violinLanding, /rel="canonical" href="https:\/\/cincinnatischoolofmusic.com\/violin-lessons"/);
 assert.match(violinLanding, /Also interested in <em>Viola or Cello\?<\/em>/);
+assert.match(violinLanding, /href="\/cello-lessons">private cello lessons<\/a>/);
+const celloLanding = readFileSync(new URL('../cello-lessons.html', import.meta.url), 'utf8');
+assert.match(celloLanding, /<title>Cello Lessons in Cincinnati/);
+assert.match(celloLanding, /<h1>Cello Lessons <em>in Cincinnati<\/em><\/h1>/);
+assert.match(celloLanding, /rel="canonical" href="https:\/\/cincinnatischoolofmusic.com\/cello-lessons"/);
+assert.match(celloLanding, /data-service-name="Cello"/);
+assert.doesNotMatch(celloLanding, /service=violin/);
 assert.match(violinLanding, /href="\/request-info\/\?intent=question"/);
 assert.doesNotMatch(violinLanding, /<h1>Strings Lessons/);
 for (const component of ['Nav', 'Footer']) {
   const markup = readFileSync(new URL('../src/components/' + component + '.astro', import.meta.url), 'utf8');
   assert.match(markup, /href="\/violin-lessons">Violin<\/a>/);
+  assert.match(markup, /href="\/cello-lessons">Cello<\/a>/);
   assert.doesNotMatch(markup, /href="\/violin-lessons">Strings<\/a>/);
 }
 console.log('Known-intent service-page request forms verified.');
@@ -50,5 +59,6 @@ assert.ok(lessonFitRouter.includes("voice: '/voice-lessons/'"));
 assert.ok(lessonFitRouter.includes("guitar: '/guitar-lessons/'"));
 assert.ok(lessonFitRouter.includes("drums: '/drum-lessons/'"));
 assert.ok(lessonFitRouter.includes("violin: '/violin-lessons/'"));
+assert.ok(lessonFitRouter.includes("cello: '/cello-lessons/'"));
 assert.ok(lessonFitRouter.includes("music_discovery: '/early-childhood-music-discovery-lessons/'"));
 assert.ok(lessonFitRouter.includes("window.location.replace(destination + query + window.location.hash)"));
