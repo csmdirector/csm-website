@@ -11,6 +11,7 @@ const routes = [
   '/guitar-lessons',
   '/drum-lessons',
   '/violin-lessons',
+  '/cello-lessons',
   '/flute-clarinet-lessons',
   '/adult-lessons',
   '/early-childhood-music-discovery-lessons',
