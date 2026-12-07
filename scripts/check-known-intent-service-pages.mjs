@@ -43,6 +43,13 @@ assert.match(celloLanding, /<h1>Cello Lessons <em>in Cincinnati<\/em><\/h1>/);
 assert.match(celloLanding, /rel="canonical" href="https:\/\/cincinnatischoolofmusic.com\/cello-lessons"/);
 assert.match(celloLanding, /data-service-name="Cello"/);
 assert.doesNotMatch(celloLanding, /service=violin/);
+const generalFaq = readFileSync(new URL('../lessons.html', import.meta.url), 'utf8');
+for (const markup of [violinLanding, celloLanding, generalFaq]) {
+  assert.ok(markup.includes('href="https://antonioviolins.com/"'));
+  assert.ok(markup.includes('href="https://www.stringsnthingsviolinshop.com/"'));
+  assert.ok(markup.includes('Bring the student to the shop to be fitted for the correct instrument size.'));
+}
+assert.doesNotMatch(celloLanding, /ask us before committing to an instrument|ask us about the right starting age and instrument size/i);
 assert.match(violinLanding, /href="\/request-info\/\?intent=question"/);
 assert.doesNotMatch(violinLanding, /<h1>Strings Lessons/);
 for (const component of ['Nav', 'Footer']) {
