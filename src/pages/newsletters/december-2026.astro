@@ -1,0 +1,164 @@
+---
+import Base from '../../layouts/Base.astro';
+import NewsletterShare from '../../components/NewsletterShare.astro';
+const shareTitle = 'The Music We Share';
+const shareDescription = 'Aidan T. and his mother look back on ten years of piano lessons. Plus a note from Anna and Joe, holiday closures, and our newest students.';
+const social = {
+  title: shareTitle,
+  description: shareDescription,
+  image: '/images/newsletters/december-2026-hero.jpg',
+  imageAlt: 'Aidan T. with piano teacher David Warf at CSM Anderson',
+  imageWidth: 1360,
+  imageHeight: 760
+};
+---
+<Base title="The Music We Share — December 2026 Newsletter | Cincinnati School of Music" description={shareDescription} canonicalPath="/newsletters/december-2026/" social={social}>
+<div class="newsletter-page">
+<div class="issue-nav"><a href="/newsletters/">← All newsletters</a><span>December 2026</span></div>
+<article class="newsletter">
+<header class="issue-hero">
+<div class="hero-title"><p class="eyebrow">Cincinnati School of Music · December 2026</p>
+<h1>The music<br>we <em>share.</em></h1><p>A little more music in the room. A little more connection between the people in it.</p></div>
+<img src="/images/newsletters/december-2026-hero.jpg" alt="Aidan T. with piano teacher David Warf at CSM Anderson" width="1360" height="760" fetchpriority="high" />
+<p class="caption">Pictured: Aidan T. in a piano lesson with teacher David Warf at our Anderson location.</p>
+</header>
+<NewsletterShare title={shareTitle} caption={shareDescription} canonicalPath="/newsletters/december-2026/" />
+<nav class="issue-contents" aria-label="In this issue"><span>In this issue</span>
+<a href="#note">Anna &amp; Joe’s note</a><a href="#aidan">Aidan’s interview</a><a href="#practice">Practice tip</a><a href="#dates">Holiday closures</a><a href="#welcome">New students</a>
+</nav>
+<section class="newsletter-section" id="note">
+<div class="eyebrow"><img src="https://csm-newsletter-media.jsbacker.chatgpt.site/holly.png" alt="" width="76" /> A note from Anna &amp; Joe</div>
+<h2>A season for listening.<br>And for playing.</h2>
+<p>Hello CSM Families,</p>
+<p>There is something about this time of year. Music finds its way into family gatherings, crowded rooms, and familiar traditions. It can bring friends and complete strangers into the same moment without anyone needing to say a word.</p>
+<p>Most people enjoy music. Far fewer have learned how to make it. That skill takes patience, persistence, and years of little victories. It's something to be proud of.</p>
+<p>Music can also be wonderfully private. No one needs to perform for an audience to make their lessons worthwhile. But when a student <em>chooses</em> to share a song with family, a friend, or a room full of people, they offer something only they could have made in that moment.</p>
+<p>Our December 6 recital was a reminder of that. To every student who played, every teacher who prepared them, and everyone who came to listen: thank you for making the music worth sharing.</p>
+<p><strong>Anna &amp; Joe</strong></p>
+<div class="eyebrow">One thought to carry into the holidays</div>
+<blockquote>“Play for yourself. And if the moment feels right, play for someone else.”</blockquote>
+</section>
+<section class="newsletter-section" id="aidan">
+<div class="eyebrow">Student spotlight &nbsp;·&nbsp; December 2026</div>
+<h2>Aidan T.<br><em>Nearly a decade in the making.</em></h2>
+<p>Aidan's first CSM recital was almost ten years ago, when he played <em>Star Wars</em>. This December, his family shared a photo from that first performance alongside a new one. Here is what Aidan and his mother had to say, in their own words.</p>
+<div class="recitals">
+<figure><img src="/images/newsletters/december-2026-first.jpg" alt="Aidan at his first CSM recital" loading="lazy" /><figcaption>Then &nbsp;·&nbsp; His first recital</figcaption></figure>
+<figure><img src="/images/newsletters/december-2026-now.jpg" alt="Aidan at the December 2026 recital" loading="lazy" /><figcaption>Now &nbsp;·&nbsp; December 2026</figcaption></figure>
+</div>
+<div class="eyebrow">The full conversation</div>
+<h3>In Aidan's own words</h3>
+<p>Seven questions on practice, performance and the music that inspires him. The answers below are published in full, with only his last name abbreviated for the newsletter.</p>
+<h4>What do you play, who is your teacher, and how long have you been at CSM?</h4>
+<p>I am Aidan T. I am taught by David Warf and have learned and played piano with Cincinnati School of Music for 10 years.</p>
+<h4>What made you want to learn your instrument?</h4>
+<p>I had little interest in music but my mother was very adamant about me being involved in a form of musical art so I was enrolled at CSM and have loved piano ever since.</p>
+<h4>What are you working on right now, and what is the coolest thing you have learned lately?</h4>
+<p>I am currently working on three different pieces of music: Debussy’s Third Movement of the Bergmasque suite Clair de Lune, Reinhold’s 3rd Impromptu Op 28 in C Sharp Minor, and Haydn’s 1st Movement of his 11th Piano Concerto in D major.</p>
+<h4>What has been the hardest part, and what kept you going?</h4>
+<p>The hardest part is definitely all the long time practicing little minute details of my pieces that require immense technical work that is usually a 2-4 bar part. I usually go crazy playing the same thing over and over again but I know in practicing continually it will lead to better performances.</p>
+<h4>You&#x27;ve played in many recitals. How has performing in recitals helped your progress and what is the biggest thing you learned from doing them?</h4>
+<p>Performing in recitals allows me to not only showcase my skills but also teach me how to play under pressure. There isn’t a feeling I can think of like the nerves I get before I play a piece in front of a crowd. Doing this has allowed me to work on my performance technique and also how to approach concert venues with success knowing that the pressure is on.</p>
+<h4>Who is a musician you look up to?</h4>
+<p>A musician I look up to from the classical stand point is definitely Haydn as his classical symphonies are marvels for future composers to compare and build off of. This along with his experimentation and clever twists throughout a lot of his concertos like the one I’m playing I have always appreciated in classical music. A more modern artist I look up to is Laufey who writes more modern approaches to classical jazz with modern vocals. She also plays songs with mass string numbers and has one of my favorite nocturnes ever.</p>
+<h4>What would you tell a kid who is thinking about starting lessons?</h4>
+<p>I would tell a new learner that learning an instrument is extremely fun and very helpful in brain development and being able to focus on tasks. Learning an instrument takes time and intense focus, learning the piano has taught me how to hone in on tasks ahead of me and really appreciate the work I am perfecting. Something very important to remember is it takes a long time to get good at something brand new, perseverance and concentration will allow you to excel at your instrument and become an incredible musician!</p>
+</section>
+<section class="newsletter-section" id="parent">
+<div class="eyebrow">From a parent's perspective</div>
+<h2>Ten years, through a mother's eyes.</h2>
+<h4>What has changed since Aidan started lessons?</h4>
+<p>Aidan’s appreciation for classical music, music composition, and the performing arts has grown tremendously. He has come such a long way since his first recital nearly 10 years ago, when he played Star Wars, to now learning and performing much more complex pieces like Impromptu in C-sharp minor and Clair de Lune. He devotes so much time, focus, and attention to learning each piece. He has become an expressive, confident, and deliberate pianist.</p>
+<p>I can’t believe he is now a senior in high school and that his years of recitals and performances are beginning to wind down. But I’m happy to say that his time studying piano has instilled in him a sense of perseverance and a genuine excitement for continuing music. Although he plans to major in engineering, he hopes to keep piano in his life in college and will even audition for a performing arts scholarship to continue pursuing his passion for piano performance.</p>
+<p>Aidan's mother</p>
+<figure><img src="/images/newsletters/december-2026-portrait.jpg" alt="Aidan and David Warf" loading="lazy" /><figcaption>Aidan T. and teacher David Warf</figcaption></figure>
+<p>Thanks to Aidan and his family for sharing his story, and to David for the years of musical guidance behind it.</p>
+</section>
+<section class="newsletter-section" id="practice">
+<div class="eyebrow">A small idea for home</div>
+<h2>Five minutes counts.</h2>
+<p>During the busiest holiday weeks, five focused minutes on a favorite piece can be plenty. And if your student wants to share a song with someone, wonderful. No stage, no pressure, and no need for it to be perfect. The teacher can take care of the technical details at the next lesson.</p>
+</section>
+<section class="newsletter-section dates" id="dates">
+<div class="eyebrow">The calendar</div>
+<h2>Holiday lesson closures</h2>
+<dl><div><dt>December 24–26</dt><dd>Holiday break</dd></div>
+<div><dt>Dec 31–Jan 1</dt><dd>New Year's break</dd></div></dl>
+<p>These are scheduled closures and are already accounted for in lesson schedules and tuition. <a href="https://cincinnatischoolofmusic.com/holiday-schedule-closures">View the full school holiday calendar</a>.</p>
+</section>
+<section class="newsletter-section" id="welcome">
+<div class="eyebrow">New faces, new music</div>
+<h2>Welcome, new families.</h2>
+<p>To everyone who enrolled in November, including those beginning their lessons in December, we're happy to welcome you to CSM.</p>
+<ul class="inset"><li>Adrienne F.</li>
+<li>Alexa L.</li>
+<li>Ammber S.</li>
+<li>Andrew H.</li>
+<li>Annaleigh C.</li>
+<li>Asher H.</li>
+<li>Avery L.</li>
+<li>Carter F.</li>
+<li>Chris P.</li>
+<li>Clayton M.</li>
+<li>Cohen R.</li>
+<li>Coleson N.</li>
+<li>Daniel A.</li>
+<li>Danielle O.</li>
+<li>David G.</li>
+<li>Douglas F.</li>
+<li>Eden H.</li>
+<li>Ela U.</li>
+<li>Emmett K.</li>
+<li>Grant L.</li>
+<li>Greyson S.</li>
+<li>Hudson P.</li>
+<li>Jack M.</li>
+<li>Jack T.</li>
+<li>Jaidyn S.</li>
+<li>John M.</li>
+<li>Jose O.</li>
+<li>Kayleigh S.</li>
+<li>Kylie K.</li>
+<li>Kynlee H.</li>
+<li>Lacey N.</li>
+<li>Layla R.</li>
+<li>Leela B.</li>
+<li>Lila T.</li>
+<li>Libby P.</li>
+<li>Lucas C.</li>
+<li>Mark E.</li>
+<li>Marko G.</li>
+<li>Maxene G.</li>
+<li>Maya A.</li>
+<li>Omi H.</li>
+<li>Padma N.</li>
+<li>Paul N.</li>
+<li>Renee G.</li>
+<li>Russell B.</li>
+<li>Samar T.</li>
+<li>Samson O.</li>
+<li>Savannah H.</li>
+<li>Shanaya M.</li>
+<li>Shelby T.</li>
+<li>Tanner C.</li>
+<li>Taylor L.</li>
+<li>Vaeda H.</li>
+<li>Victoria G.</li>
+<li>Victoria V.</li></ul>
+<p>We're glad you're here and look forward to all the music ahead.</p>
+</section>
+<NewsletterShare title={shareTitle} caption={shareDescription} canonicalPath="/newsletters/december-2026/" />
+</article><a class="archive-return" href="/newsletters/">← Back to newsletters</a></div>
+</Base>
+<style>
+.newsletter-page{background:#f6efe6;padding:32px 24px 72px;color:#382c25}.issue-nav{max-width:820px;margin:0 auto 24px;display:flex;justify-content:space-between;gap:16px;font-size:14px}.issue-nav a,.archive-return{color:#754027;text-underline-offset:4px}.newsletter{max-width:820px;margin:auto;background:#fffdfa;box-shadow:0 8px 40px #152b400b}.issue-hero>img{display:block;width:100%;height:auto}.hero-title{background:#20384b;padding:40px 52px 44px}.hero-title h1{font-family:Georgia,'Times New Roman',serif;font-weight:400;color:#fff8ef;font-size:clamp(42px,7vw,68px);line-height:1.1;letter-spacing:-.025em;margin:18px 0}.hero-title p{color:#fff3e4;font-size:18px;line-height:1.65}.hero-title .eyebrow{color:#ffe3cb;font-size:11px;line-height:1.7}.eyebrow{font-family:var(--f);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.17em;color:#9b4f2d;margin-bottom:12px}.issue-contents{padding:24px 52px;border-bottom:1px solid #e9dacc;display:flex;gap:10px 18px;flex-wrap:wrap;font-size:13px;line-height:1.6}.issue-contents span{width:100%;text-transform:uppercase;font-size:10px;letter-spacing:.18em;font-weight:600;color:#805b45}.issue-contents a{color:#754027;text-underline-offset:3px}.newsletter-section{padding:48px 52px;border-bottom:1px solid #e9dacc;scroll-margin-top:90px}.newsletter-section h2{font-family:Georgia,'Times New Roman',serif;font-size:clamp(28px,4vw,36px);line-height:1.25;font-weight:400;color:#152b40;margin:0 0 26px;letter-spacing:-.015em}.newsletter-section p{font-family:Arial,Helvetica,sans-serif;font-size:17px;color:#382c25;line-height:1.8;margin:0 0 24px}.newsletter-section p:last-child{margin-bottom:0}.newsletter-section strong{font-weight:700}.newsletter-section figure{margin:32px 0}.newsletter-section figure img{display:block;width:100%;height:auto}.newsletter-section figcaption{font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#756353;line-height:1.65;margin-top:12px}.newsletter-section blockquote{font-family:Georgia,'Times New Roman',serif;font-size:25px;line-height:1.5;border-left:3px solid #9b4f2d;padding:8px 0 8px 24px;margin:32px 0;color:#754027}.newsletter-section .inset{padding:24px;background:#f6efe6;margin:24px 0;line-height:1.85}.newsletter-section .inset:last-child{margin-bottom:0}.dates{background:#fcf4ea}.dates dl>div{display:grid;grid-template-columns:180px 1fr;gap:20px;border-top:1px solid #e5d2bf;padding:16px 0;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6}.dates dt{font-weight:700;color:#754027}.dates dd{margin:0}.signoff{text-align:center;background:#152b40;border:0}.signoff p{color:#fff3e4}.archive-return{display:block;max-width:820px;margin:28px auto 0;font-size:14px}@media(max-width:600px){.newsletter-page{padding:20px 12px 48px}.issue-nav{font-size:12px;padding:0 8px}.hero-title{padding:28px 24px 32px}.hero-title p{font-size:17px}.newsletter-section{padding:34px 24px}.newsletter-section p{font-size:16px;line-height:1.8}.issue-contents{padding:22px 24px}.newsletter-section .inset{padding:18px}.newsletter-section blockquote{font-size:23px;padding-left:18px}.dates dl>div{grid-template-columns:1fr;gap:4px}.newsletter-section figcaption{font-size:12px}}@media print{.issue-nav,.issue-contents,.archive-return{display:none}.newsletter-page{padding:0}.newsletter{box-shadow:none}.newsletter-section{break-inside:avoid}}
+.caption{padding:12px 24px;background:#f5e9dc;font-size:14px;line-height:1.6}
+.eyebrow img{display:inline-block;vertical-align:middle;margin-right:10px}
+.recitals{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr));gap:18px}
+#parent figure{max-width:460px;margin:24px auto}
+h3{font:normal 30px/1.25 Georgia,serif;margin:16px 0}
+h4{font:600 18px/1.5 Arial,sans-serif;margin:32px 0 10px}
+ul.inset{columns:2;list-style:none;font-size:16px}
+li{break-inside:avoid}
+@media(max-width:420px){ul.inset{padding:12px;font-size:14px}}
+</style>

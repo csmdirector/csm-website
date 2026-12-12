@@ -33,6 +33,7 @@ const routes = [
   '/locations',
   '/teachers',
   '/newsletters/',
+  '/newsletters/december-2026/',
   '/newsletters/november-2026/',
   '/newsletters/october-2026/',
   '/newsletters/september-2026/',
